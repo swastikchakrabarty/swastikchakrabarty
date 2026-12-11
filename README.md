@@ -58,7 +58,7 @@
 - **Overnight deep-work cadence:** `00:00–06:00 IST`.
 - **Discipline:** `6-day Arnold Split` hypertrophy.
 - **Strategic thinking:** `2364` peak rapid chess rating.
-- **Multilingual curiosity:** Russian, German, Malayalam.
+- **Multilingual curiosity:** Spanish, German & light Russian.
 
 ---
 
